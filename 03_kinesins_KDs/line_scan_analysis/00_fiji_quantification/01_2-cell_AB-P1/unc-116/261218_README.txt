@@ -1,0 +1,12 @@
+unc-116 RNAi - 2-cell stage, AB-P1 boundary
+Fiji line-scan quantification of erm-1 (ch2) and set-3 (ch1) across the membrane.
+
+Each session folder has:
+  01_input/261218_README.txt   the images that were measured, and where the raw images are
+  02_scripts/                  the Fiji macro that was run
+  03_output/                   the datafile (line-scan values) and logfile (settings per embryo)
+
+Used by the R analyses in line_scan_analysis/:
+  01_erm1_RNAi_results_merged
+
+Copied from WILTON: erm-1_LP306_RNAi/SZP260521_RNAi_treatments/unc-116/
