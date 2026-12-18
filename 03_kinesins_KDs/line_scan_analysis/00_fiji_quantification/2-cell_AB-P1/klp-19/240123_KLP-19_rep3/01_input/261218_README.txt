@@ -1,0 +1,10 @@
+Images used: 4 embryos, klp-19 RNAi, 2-cell stage, AB-P1 boundary
+
+240123_KLP-19_RNAi_01_R3D.dv
+240123_KLP-19_RNAi_06_R3D.dv
+240123_KLP-19_RNAi_09_R3D.dv
+240123_KLP-19_RNAi_10_R3D.dv
+
+Raw images are on WILTON:
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/KLP-19_RNAi/240123_KLP-19_rep3/
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/KLP-19_RNAi/240123_KLP-19_rep3/240123_KLP-19_rep3/

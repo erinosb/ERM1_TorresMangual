@@ -1,0 +1,7 @@
+Images used: 2 embryos, bmk-1 RNAi, 4-cell stage, ABa-EMS boundary
+
+230408_BMk-1_RNAi_LP306_02_R3D.dv
+230408_BMk-1_RNAi_LP306_05_R3D.dv
+
+Raw images are on WILTON:
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/BMK-1_RNAi/LP306/230408_LP306_BMK-1_rep1/

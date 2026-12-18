@@ -1,0 +1,17 @@
+klp-18 RNAi - 2-cell stage, AB-P1 boundary
+Fiji line-scan quantification of erm-1 (ch2) and set-3 (ch1) across the membrane.
+
+Sessions (one folder per imaging session):
+  231207_LP306_KLP-18_rep1                  5 embryos
+  231208_LP306_KLp-18_rep2                  7 embryos
+  231224_LP3-6_klp-18_RNAi-rep3             5 embryos
+
+Each session folder has:
+  01_input/261218_README.txt   the images that were measured, and where the raw images are
+  02_scripts/           the Fiji macro that was run
+  03_output/            the datafile (line-scan values) and logfile (settings per embryo)
+
+Used by the R analyses in line_scan_analysis/:
+  01_erm1_RNAi_results_merged
+
+Copied from WILTON: erm-1_LP306_RNAi/SZP260521_RNAi_treatments/KLP-18_RNAi/

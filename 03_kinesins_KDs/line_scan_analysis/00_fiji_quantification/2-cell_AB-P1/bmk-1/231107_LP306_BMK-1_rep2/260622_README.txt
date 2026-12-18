@@ -1,0 +1,37 @@
+260526
+
+Sam Zavislan-Pullaro 
+
+Project: Naly's erm-1 RNAi experiments 
+
+Purpose: Quantify signal across membrane 
+
+Treatment: bmk-1 RNAi rep 2
+
+Steps: 
+
+1) Look through contacts sheets to find representative images of embryos at 2-cell stage
+
+2) Copy images from external hard-drive to local folder
+
+PATH from hard-drive:
+
+/Volumes/UPHALL/projects/naly/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/BMK-1_RNAi/LP306/231107_LP306_BMK-1_rep2
+
+Images selected: 
+
+231107_LP306_BMK-1_01_R3D.dv
+231107_LP306_BMK-1_02_R3D.dv
+231107_LP306_BMK-1_06_R3D.dv
+231107_LP306_BMK-1_10_R3D.dv
+
+PATH to folder: 
+
+/Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/BMK-1_RNAi/231107_LP306_BMK-1_rep2
+
+Notes: 
+
+* Logfile and datafile still directed to input directory. Manually moved them to output
+* Need to troubleshoot
+* Used zSliceDepth = 7
+* New macro script

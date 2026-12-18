@@ -1,0 +1,15 @@
+Images used: 6 embryos, nmy-1 RNAi, 2-cell stage, AB-P1 boundary
+
+240108_LP306_NMY-1_RNAi_02_R3D.dv
+240108_LP306_NMY-1_RNAi_06_R3D.dv
+240108_LP306_NMY-1_RNAi_09_R3D.dv
+240108_LP306_NMY-1_RNAi_10_R3D.dv
+240108_LP306_NMY-1_RNAi_11_R3D.dv
+240108_LP306_NMY-1_RNAi_12_R3D.dv
+
+Raw images are on WILTON:
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/NMY-1_RNAi/240108_NMY-1_RNAi-rep1/
+
+Note: 240108_LP306_NMY-1_RNAi_13_R3D.dv was also run through the macro (it is in the logfile)
+but was removed from the datafile because it was at the 4-cell stage
+(see ../260624_README.txt).

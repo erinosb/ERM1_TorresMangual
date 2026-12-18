@@ -1,0 +1,146 @@
+Initiaiting macro: erm1_membrane_quantification_2cell
+
+Date: 2026-6-24
+Time: 1856
+
+Input Directory: /Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/unc-116/240120_LP306_UNC-116_RNAi-rep3/01_raw_input
+Output Directory: /Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/unc-116/240120_LP306_UNC-116_RNAi-rep3/03_output
+
+Channel 2 will be included in the composite in magenta
+Channel 3 will be included in the composite in green
+Channel 4 will be included in the composite in blue
+
+Will process the following DV files:
+	240120_LP306_UNC-116_03_R3D.dv
+	240120_LP306_UNC-116_06_R3D.dv
+	240120_LP306_UNC-116_07_R3D.dv
+	240120_LP306_UNC-116_10_R3D.dv
+	240120_LP306_UNC-116_12_R3D.dv
+	240120_LP306_UNC-116_15_R3D.dv
+
+Now processing file:	240120_LP306_UNC-116_03_R3D.dv
+	--Starting Z-projection
+	--There are 66 slices
+	--Splice Depth is: 7
+	--Z-projection complete from 37 to 43 using Sum Slices method.
+	--Evaluating Min and Max Thresholds
+Note - channel1 settings must match Channel2 settings for max and min brightness
+	--Setting Channel1 min: 1067.0039
+	--Setting Channel1 max: 7052.6719
+	--Setting Channel2 min: 1067.0039
+	--Setting Channe2 max: 7052.6719
+	--Starting AP axis determination
+	--Anterior point: 434, 377
+	--Posterior point: 732.8334, 144.8333
+	--AP axis angle: -37.844 degrees (image pixel data not rotated)
+	--Get Region of Interest (ROI) Selection
+	--Selection of ROI complete. Rectangle dimensions: 333 x 69, AP angle -37.844 degrees. Bounding box: 430, 131, 306, 259
+	--Saving ROI overlay image (.tif)
+	--Saved: /Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/unc-116/240120_LP306_UNC-116_RNAi-rep3/03_output/240120_LP306_UNC-116_03_R3D_ROI.tif
+	--Select Channel 02
+	--Select Channel 01
+
+Now processing file:	240120_LP306_UNC-116_06_R3D.dv
+	--Starting Z-projection
+	--There are 66 slices
+	--Splice Depth is: 7
+	--Z-projection complete from 31 to 37 using Sum Slices method.
+Note - channel1 settings must match Channel2 settings for max and min brightness
+	--Setting Channel1 min: 1067.0039
+	--Setting Channel1 max: 7052.6719
+	--Setting Channel2 min: 1067.0039
+	--Setting Channe2 max: 7052.6719
+	--Starting AP axis determination
+	--Anterior point: 305, 633
+	--Posterior point: 646.1666, 404.8333
+	--AP axis angle: -33.774 degrees (image pixel data not rotated)
+	--Get Region of Interest (ROI) Selection
+	--Selection of ROI complete. Rectangle dimensions: 333 x 69, AP angle -33.774 degrees. Bounding box: 328, 385, 315, 243
+	--Saving ROI overlay image (.tif)
+	--Saved: /Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/unc-116/240120_LP306_UNC-116_RNAi-rep3/03_output/240120_LP306_UNC-116_06_R3D_ROI.tif
+	--Select Channel 02
+	--Select Channel 01
+
+Now processing file:	240120_LP306_UNC-116_07_R3D.dv
+	--Starting Z-projection
+	--There are 61 slices
+	--Splice Depth is: 7
+	--Z-projection complete from 34 to 40 using Sum Slices method.
+Note - channel1 settings must match Channel2 settings for max and min brightness
+	--Setting Channel1 min: 1067.0039
+	--Setting Channel1 max: 7052.6719
+	--Setting Channel2 min: 1067.0039
+	--Setting Channe2 max: 7052.6719
+	--Starting AP axis determination
+	--Anterior point: 550, 560
+	--Posterior point: 231.5, 360.8333
+	--AP axis angle: -147.9811 degrees (image pixel data not rotated)
+	--Get Region of Interest (ROI) Selection
+	--Selection of ROI complete. Rectangle dimensions: 333 x 69, AP angle -147.9811 degrees. Bounding box: 203, 327, 319, 236
+	--Saving ROI overlay image (.tif)
+	--Saved: /Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/unc-116/240120_LP306_UNC-116_RNAi-rep3/03_output/240120_LP306_UNC-116_07_R3D_ROI.tif
+	--Select Channel 02
+	--Select Channel 01
+
+Now processing file:	240120_LP306_UNC-116_10_R3D.dv
+	--Starting Z-projection
+	--There are 66 slices
+	--Splice Depth is: 7
+	--Z-projection complete from 27 to 33 using Sum Slices method.
+Note - channel1 settings must match Channel2 settings for max and min brightness
+	--Setting Channel1 min: 1067.0039
+	--Setting Channel1 max: 7052.6719
+	--Setting Channel2 min: 1067.0039
+	--Setting Channe2 max: 7052.6719
+	--Starting AP axis determination
+	--Anterior point: 452, 317
+	--Posterior point: 464.8333, 680.8334
+	--AP axis angle: 87.9799 degrees (image pixel data not rotated)
+	--Get Region of Interest (ROI) Selection
+	--Selection of ROI complete. Rectangle dimensions: 333 x 69, AP angle 87.9799 degrees. Bounding box: 418, 340, 81, 336
+	--Saving ROI overlay image (.tif)
+	--Saved: /Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/unc-116/240120_LP306_UNC-116_RNAi-rep3/03_output/240120_LP306_UNC-116_10_R3D_ROI.tif
+	--Select Channel 02
+	--Select Channel 01
+
+Now processing file:	240120_LP306_UNC-116_12_R3D.dv
+	--Starting Z-projection
+	--There are 76 slices
+	--Splice Depth is: 7
+	--Z-projection complete from 36 to 42 using Sum Slices method.
+Note - channel1 settings must match Channel2 settings for max and min brightness
+	--Setting Channel1 min: 1067.0039
+	--Setting Channel1 max: 7052.6719
+	--Setting Channel2 min: 1067.0039
+	--Setting Channe2 max: 7052.6719
+	--Starting AP axis determination
+	--Anterior point: 348, 698
+	--Posterior point: 496.8333, 331.5
+	--AP axis angle: -67.8982 degrees (image pixel data not rotated)
+	--Get Region of Interest (ROI) Selection
+	--Selection of ROI complete. Rectangle dimensions: 333 x 69, AP angle -67.8982 degrees. Bounding box: 337, 334, 190, 335
+	--Saving ROI overlay image (.tif)
+	--Saved: /Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/unc-116/240120_LP306_UNC-116_RNAi-rep3/03_output/240120_LP306_UNC-116_12_R3D_ROI.tif
+	--Select Channel 02
+	--Select Channel 01
+
+Now processing file:	240120_LP306_UNC-116_15_R3D.dv
+	--Starting Z-projection
+	--There are 76 slices
+	--Splice Depth is: 7
+	--Z-projection complete from 35 to 41 using Sum Slices method.
+Note - channel1 settings must match Channel2 settings for max and min brightness
+	--Setting Channel1 min: 1067.0039
+	--Setting Channel1 max: 7052.6719
+	--Setting Channel2 min: 1067.0039
+	--Setting Channe2 max: 7052.6719
+	--Starting AP axis determination
+	--Anterior point: 613, 433
+	--Posterior point: 279.5, 606.1667
+	--AP axis angle: 152.5598 degrees (image pixel data not rotated)
+	--Get Region of Interest (ROI) Selection
+	--Selection of ROI complete. Rectangle dimensions: 333 x 69, AP angle 152.5598 degrees. Bounding box: 271, 413, 328, 215
+	--Saving ROI overlay image (.tif)
+	--Saved: /Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/unc-116/240120_LP306_UNC-116_RNAi-rep3/03_output/240120_LP306_UNC-116_15_R3D_ROI.tif
+	--Select Channel 02
+	--Select Channel 01

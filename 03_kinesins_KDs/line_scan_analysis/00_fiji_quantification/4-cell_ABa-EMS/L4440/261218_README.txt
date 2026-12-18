@@ -1,0 +1,20 @@
+L4440 RNAi - 4-cell stage, ABa-EMS boundary
+Fiji line-scan quantification of erm-1 (ch2) and set-3 (ch1) across the membrane.
+
+Sessions (one folder per imaging session):
+  230713_L4440_RNAi_rep1                    3 embryos
+  230828_L4440_RNAi_rep2                    4 embryos
+  231107_LP306_L4440                        1 embryo
+  240122_LP306_L4440-rep3                   3 embryos
+
+Each session folder has:
+  01_input/261218_README.txt   the images that were measured, and where the raw images are
+  02_scripts/           the Fiji macro that was run
+  03_output/            the datafile (line-scan values) and logfile (settings per embryo)
+
+Used by the R analyses in line_scan_analysis/:
+  03_bmk-1_RNAi_4-cell_ABa-EMS
+  04_erm1_bmk1_2-cell_4-cell_merged
+  05_erm1_bmk1_4-cell_Aba-ABp-EMS
+
+Copied from WILTON: erm-1_LP306_RNAi/SZP260521_RNAi_treatments/L4440_RNAi_4-cell_ABa-EMS/
