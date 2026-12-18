@@ -1,0 +1,13 @@
+231109_LP306_L4440
+
+exposure settings:
+exposure seettings:
+Cy5 - 2.000/100%
+mCherry  - 1.000/100%
+FITC -  0.0800/100%
+DAPI - 0.0100/32%
+
+
+01 - very nice 2-cell stage embryo, no erm-1 mRNA localization? no membrane?
+
+02 - 

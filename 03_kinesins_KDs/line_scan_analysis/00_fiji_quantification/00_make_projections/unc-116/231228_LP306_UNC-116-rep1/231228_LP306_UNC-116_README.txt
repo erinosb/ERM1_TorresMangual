@@ -1,0 +1,45 @@
+rep 1 of LP306 in UNC-116 RNAi
+
+
+exposure settings:
+Cy5: 2.00/ 100%
+mCherry: 1.00/ 100%
+FTITC:0.10/ 100%
+DAPI: 0.01/ 50%
+
+
+01 - 2 nice 2-cell embryos. membranes intact and clear erm-1 mRNA localization
+
+02 - v nice 4-cell. V clear erm-1 mRNA localization
+
+03 - 2-cell. bright membrnae, exposure down to 50%.
+
+04 - 2-cell, FITC back to 100%
+
+05 - nice 4-cell, as above
+
+06 - 2-cell, 
+
+07 - nice 4-cell,
+
+slide change
+
+08 - 4-cell, nice
+
+09 - 2-cell, no localization?
+
+10 - 2-cell,
+
+11 - nice 2-cell
+
+12 - 3-4ish cell
+
+13 - 
+
+
+
+
+
+
+
+

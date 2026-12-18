@@ -1,0 +1,21 @@
+231207
+
+LP306 in KLP-18
+
+exposure settings:
+Cy5 = 2.00/100%
+mCherry = 1.00/100%
+FITC = 0.10/100%
+DAPI = 0.01/50%
+
+01 - 2-cell, some erm-1 mRNA localization. Barely any Cy5 signal. membranes look good, not very perturbed. 
+
+02 - nice 4-cell, also barely any set-3. 
+
+03 - very nice 2-cell, not much set-3. erm-1 is nicely localized. membranes are intact.
+
+04 - nice 2-cell
+
+05 - 2-cell, very clear localization
+
+06 - 

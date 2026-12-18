@@ -1,0 +1,13 @@
+260515
+
+Sam Zavislan-Pullaro 
+
+Project: Naly's RNAi LP306 membrane marker strain 
+
+Purpose: Make contact sheet so we can quantify signal across membrane for marker strain. 
+
+Issue making projections. Not able to split channels on first image. 
+
+Solution: removing image from directory
+
+230408_BMk-1_RNAi_LP306_01_R3D.dv 

@@ -1,0 +1,37 @@
+260619
+
+Sam Zavislan-Pullaro 
+
+Project: Naly's erm-1 RNAi experiments 
+
+Purpose: Quantify signal across membrane 
+
+Treatment: klp-18 RNAi rep 1
+
+Steps: 
+
+1) Look through contacts sheets to find representative images of embryos at 2-cell stage
+
+2) Copy images from external hard-drive to local folder
+
+PATH from hard-drive:
+
+/Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/KLP-18_RNAi/231207_LP306_KLP-18_rep1/01_raw_input
+
+Images selected: 
+
+231207_LP306_KLP-18_06_R3D.dv
+231207_LP306_KLP-18_05_R3D.dv
+231207_LP306_KLP-18_04_R3D.dv -> not fully divided
+231207_LP306_KLP-18_03_R3D.dv
+231207_LP306_KLP-18_01_R3D.dv
+
+PATH to folder: 
+
+/Users/samzavislan/Desktop/onish/people/naly/projects/erm-1_LP306_RNAi/SZP260521_RNAi_treatments/KLP-9_RNAi/231224_LP306_klp-9_RNAi_rep3/01_raw_input
+
+Notes: 
+
+* Logfile and datafile still directed to input directory. Manually moved them to output
+* Need to troubleshoot
+* Used zSliceDepth = 7

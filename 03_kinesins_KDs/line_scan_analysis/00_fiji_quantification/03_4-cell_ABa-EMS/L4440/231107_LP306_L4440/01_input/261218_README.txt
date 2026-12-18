@@ -1,0 +1,6 @@
+Images used: 1 embryo, L4440 RNAi, 4-cell stage, ABa-EMS boundary
+
+231107_LP306_L4440_02_R3D.dv
+
+Raw images are on WILTON:
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/L4440_RNAi/231107_LP306_L4440/

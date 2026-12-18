@@ -1,0 +1,8 @@
+Images used: 3 embryos, unc-116 RNAi, 2-cell stage, AB-P1 boundary
+
+231228_LP306_UNC-116_03_R3D.dv
+231228_LP306_UNC-116_04_R3D.dv
+231228_LP306_UNC-116_10_R3D.dv
+
+Raw images are on WILTON:
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/UNC-116_RNAi/231228_LP306_UNC-116-rep1/

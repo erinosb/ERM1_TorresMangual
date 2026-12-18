@@ -1,0 +1,27 @@
+230713_l4440
+
+01- 4 cell, normal localization
+
+02-  2 cell, normal
+
+03- nice 2 cell, clear localization 
+
+04- nice 2 cell, normal 
+
+05- nice 4 cell, very clear localization 
+
+06- 4 cell, normal localization
+
+07- nice 4 cell. low set-3 signal
+
+08- 2 cell, normal localization
+
+09- nice 2 cell
+
+10- 2 cell
+
+11- nice 4 cell
+
+12- great 2 cell
+
+13- 2 cell

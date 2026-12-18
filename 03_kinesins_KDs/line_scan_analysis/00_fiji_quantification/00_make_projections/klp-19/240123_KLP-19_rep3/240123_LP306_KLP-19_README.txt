@@ -1,0 +1,27 @@
+LP306 in KLP-19 RNAi - rep3
+
+exposure settings:
+Cy5: 2.00/100%
+mCherry: 1.00/100%
+FITC: 0.10/100%
+DAPI: 0.01/50%
+
+01 - nice 2-cell, rna is localized
+
+02 - v nice 2-cell
+
+03 - 4-cell
+
+04 - 4-cell
+
+05 - nice 2-cell
+
+06 - nice 2-cell
+
+07 - nice 4-cell
+
+08 - v nice 4-cell
+
+09 -
+
+

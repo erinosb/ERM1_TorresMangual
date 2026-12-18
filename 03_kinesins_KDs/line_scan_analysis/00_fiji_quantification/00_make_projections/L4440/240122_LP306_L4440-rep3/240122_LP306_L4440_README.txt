@@ -1,0 +1,29 @@
+240122_LP306_L4440_RNAi
+
+exposure settings:
+Cy5: 2.00/100%
+mCherry: 1.00/100%
+FITC: 0.10/100%
+DAPI: 0.01/50%
+
+01 - v beautiful 2-cell stage embryo. use for heatmap
+
+02 - nice 4-cell
+
+03 - nice 4-cell
+
+04 - 2-cell, nice
+
+05 - 4-cell
+
+06 - 2-cell, nice
+
+07 - 4-cell, nice
+
+08 - nice 2-cell
+
+09 - 2-cell
+
+10 - v nice 4-cell
+
+

@@ -1,0 +1,32 @@
+240123_unc116_RNAi
+
+cy-5: 2/ 100
+mcherry: 1/100
+FITC: .10/100
+DAPI: .010/100
+
+Prep looks great and images look wildtype
+
+01- 4 cell different exposure for DAPI and FITC
+
+02- nice 2 cell 
+
+03- 2 cell 
+
+04- nice 4 cell 
+
+05- 4 cell 
+
+06- 2 cell 
+
+07- great 4 cell
+
+08- 2 cell 
+
+09- nice 2 cell 
+
+10- great 4 cell 
+
+11 - nice 2-cell
+
+12 - 

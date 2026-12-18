@@ -1,0 +1,3 @@
+channel,.y.,group1,group2,n1,n2,statistic,p,p.adj,p.adj.signif
+ch1,log2_fc,L4440,bmk-1,22,26,298,0.814,0.814,ns
+ch2,log2_fc,L4440,bmk-1,22,26,403,0.0149,0.0298,*

@@ -1,0 +1,11 @@
+L4440 RNAi - projections and contact sheets
+Fiji makes a z-projection (.tif + .jpg) of every embryo in a rep; makeContactSheet (ImageMagick montage)
+tiles the .jpgs into one contact sheet, which was used to choose embryos for the line-scan analysis.
+
+Each rep folder has:
+  01_input/261218_README.txt   the images projected and where the raw images are
+  02_scripts/                  the Fiji makeProjections macro and the makeContactSheet script
+  03_output/                   the contact sheet and the output notes
+
+The projection .tif/.jpg files were not copied; they are in each rep's output/ folder on WILTON:
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/L4440_RNAi/

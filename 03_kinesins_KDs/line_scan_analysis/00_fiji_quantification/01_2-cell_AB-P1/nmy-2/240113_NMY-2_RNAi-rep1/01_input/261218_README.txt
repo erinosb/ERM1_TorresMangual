@@ -1,0 +1,7 @@
+Images used: 2 embryos, nmy-2 RNAi, 2-cell stage, AB-P1 boundary
+
+240113_LP306_NMY-2_RNAi_02_R3D.dv
+240113_LP306_NMY-2_RNAi_10_R3D.dv
+
+Raw images are on WILTON:
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/NMY-2_RNAi/240113_NMY-2_RNAi-rep1/
