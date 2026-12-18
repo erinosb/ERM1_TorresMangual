@@ -1,0 +1,18 @@
+Images projected: 10 embryos, erm-1 RNAi
+
+240221_LP306_ERM-1_RNAi_01_R3D.dv
+240221_LP306_ERM-1_RNAi_02_R3D.dv
+240221_LP306_ERM-1_RNAi_03_R3D.dv
+240221_LP306_ERM-1_RNAi_04_R3D.dv
+240221_LP306_ERM-1_RNAi_05_R3D.dv
+240221_LP306_ERM-1_RNAi_06_R3D.dv
+240221_LP306_ERM-1_RNAi_07_R3D.dv
+240221_LP306_ERM-1_RNAi_08_R3D.dv
+240221_LP306_ERM-1_RNAi_09_R3D.dv
+240221_LP306_ERM-1_RNAi_10_R3D.dv
+
+Raw images are on WILTON:
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/ERM-1_RNAi/240221_LP306_ERM-1_RNAi-rep2/
+
+Note: The contact sheet was made on 2026-12-16 with the standard makeContactSheet script (copied here);
+this rep folder on WILTON has no copy of its own.

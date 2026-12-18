@@ -1,0 +1,38 @@
+231208_LP306_KLP-18
+
+exposure settings:
+Cy5:
+mCherry:
+FITC:
+mCherry:
+
+Overall, there is a lot of background in the mCherry channel. I preped these slides at ~ 10 am and imaged at ~1pm. They were in the dark for this time. 
+
+01 - 2-cell stage embryo, erm-1 localized? faint signals. ignore
+
+02 - 2-cell, also kind of faint. ignore
+
+03 - 2-cell, not faint at all, looks normal? RNA is localized. 
+
+04 - 2-cell, also looks good. 
+
+05 - beautiful 2-cell, great localization
+
+06 - nice 4-cell
+
+07 - nice 4
+
+08 - another nice 4
+
+09 - nice 2-cell
+
+10 - nice 4-cell
+
+11 - nice 4
+
+12 - nice 2-cell
+
+
+
+
+

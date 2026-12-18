@@ -1,0 +1,26 @@
+Images projected: 15 embryos, erm-1 RNAi
+
+240219_LP306_ERM-1_01_R3D.dv
+240219_LP306_ERM-1_02_R3D.dv
+240219_LP306_ERM-1_03_R3D.dv
+240219_LP306_ERM-1_04_R3D.dv
+240219_LP306_ERM-1_05_R3D.dv
+240219_LP306_ERM-1_06_R3D.dv
+240219_LP306_ERM-1_07_R3D.dv
+240219_LP306_ERM-1_08_R3D.dv
+240219_LP306_ERM-1_09_R3D.dv
+240219_LP306_ERM-1_10_R3D.dv
+240219_LP306_ERM-1_11_R3D.dv
+240219_LP306_ERM-1_12_R3D.dv
+240219_LP306_ERM-1_13_R3D.dv
+240219_LP306_ERM-1_14_R3D.dv
+240219_LP306_ERM-1_15_R3D.dv
+
+Raw images are on WILTON:
+/Volumes/WILTON/01_PROJECTS/01_erm-1_NalyT/LP306_membrane_marker_RNAi_project/LP306-membrane_marker/ERM-1_RNAi/240219_LP306_ERM-1-rep1/
+
+Note: Two versions of the macro are in the rep folder. They differ only in brightness (setMinAndMax).
+By file times, 260624_makeProjections_240219_ERM-1_rep1.ijm was saved before the projections were made
+and 260520_... was edited afterwards, so 260624_... is most likely the one that was run.
+The contact sheet was made on 2026-12-16 with the standard makeContactSheet script (copied here);
+this rep folder on WILTON has no copy of its own.

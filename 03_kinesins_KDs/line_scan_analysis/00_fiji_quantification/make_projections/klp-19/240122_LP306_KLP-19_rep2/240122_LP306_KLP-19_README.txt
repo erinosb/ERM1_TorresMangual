@@ -1,0 +1,47 @@
+240122_LP306_KLP-19_RNAi-rep2
+
+exposure settings:
+Cy5: 2.00/100%
+mCherry: 1.00/100%
+FITC: 0.10/100%
+DAPI: 0.01/50%
+
+
+
+01 - 2-cell
+
+02 - 2-cell
+
+03 - 2-cell. There is no junk around embryos like I saw with the NMY-2 RNAi. that might be sample specific. These look great. erm-1 is nicely localized. 
+
+04 - 4-cell, nice
+
+05 - 2-cell, nice
+
+06 - 4-cell, nice
+
+07 - 2-cell
+
+08 - 4-cell, nice
+
+09 - 4-cell, a lot of background fluorescence
+
+10 - 2-cell, nice
+
+11 - 2-cell, elongated, nice
+
+12 - v nice 4-cell
+
+13 - v nice 2-cell
+
+14 - 4-cell, elongated
+
+15 - 4-cell, chunky
+
+
+
+
+
+
+
+

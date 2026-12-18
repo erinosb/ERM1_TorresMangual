@@ -1,0 +1,13 @@
+260519
+
+Sam Zavislan-Pullaro 
+
+Project: Naly's RNAi LP306 strain (membrane marker) images
+
+Purpose: Use Nishimacros to make contacts sheets so we can quantify signal across membrane
+
+Notes:
+
+* There was sub-directory for images 08-12
+* I combined the outputs from macro script for both directories containing 240123_KLP-19_rep3 into the same output folder for the contact sheet
+* Contact sheet looks really good. Best rep for klp-19 RNAi

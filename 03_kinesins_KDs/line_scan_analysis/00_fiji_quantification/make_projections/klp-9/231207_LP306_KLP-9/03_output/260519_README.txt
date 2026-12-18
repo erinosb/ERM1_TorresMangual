@@ -1,0 +1,12 @@
+260519
+
+Sam Zavislan-Pullaro
+
+Project: Naly's RNAi LP306 strain (membrane marker) images
+
+Purpose: Use Nishimacros to make contacts sheets so we can quantify signal across membrane
+
+Notes: 
+* Image 01 looks good
+* Image 02 blown out
+
